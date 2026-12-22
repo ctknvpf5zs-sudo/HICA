@@ -6,13 +6,13 @@
 <title>HICA trên điện thoại</title>
 <meta name="claude:search" content="Ứng dụng HICA bản điện thoại để tra cứu hoá đơn điện tử MobiFone Invoice. Người dùng chọn hoá đơn XML, PDF hoặc ảnh, sao chép mã số thuế và số bảo mật, mở trang tra cứu, rồi đưa ảnh chụp kết quả vào. Trang tự ghép ảnh với hoá đơn và xuất file Word mỗi kết quả một trang.">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1c1b);--soft:light-dark(#e6f2f1,#12302e);--ink:light-dark(#112b2a,#e8f3f2);--dim:light-dark(#4b6664,#a3bfbd);--teal:light-dark(#006b68,#6fcdc8);--head:#006b68;--gold:#ffc62f;--line:light-dark(#c4d8d6,#2c4f4c);--bad:light-dark(#a8281d,#ff9d92);--warn:light-dark(#7a4f00,#ffd27a)}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1f0c15);--soft:light-dark(#fdebf2,#3a1626);--ink:light-dark(#3a1424,#fbeaf1);--dim:light-dark(#7a4d5f,#d3a9ba);--pink:light-dark(#c2185b,#ff9cc0);--head:#c2185b;--line:light-dark(#f0c6d6,#5c2a3f);--bad:light-dark(#a8281d,#ff9d92);--warn:light-dark(#7a4f00,#ffd27a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,"Segoe UI",Roboto,sans-serif;overflow-x:clip;padding-bottom:110px}
-button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 14px;border:1px solid var(--teal);border-radius:8px;background:transparent;color:var(--teal);font:600 16px/1.25 system-ui,"Segoe UI",Roboto,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
-.main{background:var(--gold);border-color:var(--gold);color:#002e2c}
-button:disabled{opacity:.45}:focus-visible,label:focus-within{outline:3px solid #2a9d98;outline-offset:2px}
+button,.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:8px 14px;border:1px solid var(--pink);border-radius:8px;background:transparent;color:var(--pink);font:600 16px/1.25 system-ui,"Segoe UI",Roboto,sans-serif;text-decoration:none;text-align:center;cursor:pointer}
+.main{background:var(--head);border-color:var(--head);color:#fff}
+button:disabled{opacity:.45}:focus-visible,label:focus-within{outline:3px solid #e0508a;outline-offset:2px}
 input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
@@ -22,7 +22,7 @@ input[type=file]{position:absolute;opacity:0;width:1px;height:1px}
 header{background:var(--head);color:#fff;padding:18px 16px 22px}
 header>div,main{max-width:720px;margin:0 auto}
 h1{margin:0;font-size:34px;line-height:1.05;letter-spacing:.03em}header p{margin:4px 0 16px}
-header .btn{width:100%;min-height:56px;font-size:18px}
+header .btn{background:#fff;border-color:#fff;color:#a8124c;width:100%;min-height:56px;font-size:18px}
 main{padding:14px 16px}
 #msg{margin:0 0 10px;white-space:pre-line;color:var(--dim)}
 ol.how{margin:6px 0;padding-left:1.3em}ol.how li{margin:8px 0}
@@ -41,8 +41,8 @@ ol.how{margin:6px 0;padding-left:1.3em}ol.how li{margin:8px 0}
   <style>
   article{border-top:1px solid var(--line);padding:14px 0}
   article h2{margin:0;font-size:17px;line-height:1.3;overflow-wrap:anywhere}
-  .sub{color:var(--dim);font-size:14px}.ok{color:var(--teal);font-weight:600}
-  .f{display:grid;grid-template-columns:minmax(0,1fr) 92px;gap:8px;align-items:end;margin-top:10px}
+  .sub{color:var(--dim);font-size:14px}.ok{color:var(--pink);font-weight:600}
+  .f{display:grid;grid-template-columns:minmax(0,1fr) 108px;gap:8px;align-items:end;margin-top:10px}
   .f label{font-size:14px;color:var(--dim)}
   .f input{display:block;width:100%;height:46px;padding:0 10px;font:17px ui-monospace,Menlo,Consolas,monospace;color:var(--ink);background:var(--soft);border:1px solid var(--line);border-radius:8px}
   .f input.miss{border:2px solid var(--bad)}.f button.done{background:var(--soft)}
@@ -63,7 +63,7 @@ ol.how{margin:6px 0;padding-left:1.3em}ol.how li{margin:8px 0}
 <style>
 #bar{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--line);padding:10px 16px 14px}
 #bar>div{max-width:688px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:10px}
-#ask{border:0;border-radius:12px;background:var(--bg);color:var(--ink);max-width:340px}#ask::backdrop{background:#002e2ccc}
+#ask{border:0;border-radius:12px;background:var(--bg);color:var(--ink);max-width:340px}#ask::backdrop{background:#4a0a24cc}
 </style>
 <div id="bar" hidden><div>
   <label class="btn">Đưa ảnh chụp vào<input id="shots" type="file" accept="image/*,.pdf" multiple></label>

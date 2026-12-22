@@ -6,11 +6,11 @@ Tra cứu hoá đơn điện tử MobiFone Invoice từ file XML, PDF hoặc ả
 
 Tiện ích cho Edge, Chrome, Cốc Cốc.
 
-1. Tải `HICA_v1.0.zip`, giải nén vào chỗ cố định, ví dụ `D:\HICA`.
+1. Tải `HICA_v1.0.1.zip`, giải nén vào chỗ cố định, ví dụ `D:\HICA`.
 2. Mở `edge://extensions` hoặc `chrome://extensions`, bật Chế độ nhà phát triển.
 3. Bấm "Tải tiện ích đã giải nén", chọn thư mục HICA.
 
-Mã nguồn nằm trong thư mục `may-tinh`. Bản 1.0 mới được thử trên trang mô phỏng, chưa thử trên trang tra cứu thật.
+Mã nguồn nằm trong thư mục `may-tinh`. Bản này mới được thử trên trang mô phỏng, chưa thử trên trang tra cứu thật.
 
 ## Bản điện thoại (bán tự động)
 

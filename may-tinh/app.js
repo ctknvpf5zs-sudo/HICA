@@ -291,7 +291,7 @@ async function lookup(row) {
   if (!res || res.kind === 'timeout') { // chưa tự làm được: người dùng làm một lần, HICA học theo
     await inject(mainTab, [0]).catch(() => { throw new Error('Không mở được trang tra cứu. Kiểm tra mạng rồi thử lại.'); });
     await call(mainTab, 0, 'manual', inv);
-    await call(mainTab, 0, 'showBar', 'HICA chưa tự tra được hoá đơn này. Bạn điền và bấm xem trên trang, khi kết quả hiện ra thì bấm nút vàng.', inv, true);
+    await call(mainTab, 0, 'showBar', 'HICA chưa tự tra được hoá đơn này. Bạn điền và bấm xem trên trang, khi kết quả hiện ra thì bấm nút trắng.', inv, true);
     await chrome.windows.update(win, { focused: true });
     res = await waitResult(base || {}, 0, { manual: true });
     if (res.kind === 'ok' && res.s?.learn?.mst && res.s.learn.code) {

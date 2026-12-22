@@ -107,14 +107,14 @@
     bar.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:2147483647';
     const s = bar.attachShadow({ mode: 'open' });
     s.innerHTML = `<style>
-      div{font:15px/1.45 "Segoe UI",Arial,sans-serif;background:#003f3d;color:#fff;padding:12px 18px;display:flex;gap:10px 14px;flex-wrap:wrap;align-items:center}
-      p{margin:0;flex:1 1 340px} button{font:600 14px "Segoe UI",Arial;padding:8px 14px;border-radius:6px;border:1px solid #7fb5b2;background:transparent;color:#fff;cursor:pointer}
-      button.m{background:#ffc62f;border-color:#ffc62f;color:#002e2c}</style><div><p></p></div>`;
+      div{font:15px/1.45 "Segoe UI",Arial,sans-serif;background:#7a0f3a;color:#fff;padding:12px 18px;display:flex;gap:10px 14px;flex-wrap:wrap;align-items:center}
+      p{margin:0;flex:1 1 340px} button{font:600 14px "Segoe UI",Arial;padding:8px 14px;border-radius:6px;border:1px solid #e79ab7;background:transparent;color:#fff;cursor:pointer}
+      button.m{background:#fff;border-color:#fff;color:#a8124c}</style><div><p></p></div>`;
     const d = s.querySelector('div'); s.querySelector('p').textContent = msg;
     const add = (t, f, m) => { const b = document.createElement('button'); b.textContent = t; if (m) b.className = 'm'; b.onclick = () => f(b); d.append(b); };
     if (buttons) {
       for (const [n, v] of [['MST', inv.mst], ['số bảo mật', inv.code]])
-        add(`Chép ${n}: ${v}`, async b => { await navigator.clipboard.writeText(v).catch(() => {}); b.style.background = '#1d6b68'; });
+        add(`Chép ${n}: ${v}`, async b => { await navigator.clipboard.writeText(v).catch(() => {}); b.style.background = '#c2185b'; });
       add('Chụp kết quả này', () => action = 'capture', true);
     }
     add('Bỏ qua hoá đơn này', () => action = 'skip');
