@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "HICA - Tra cứu hoá đơn",
+  "short_name": "HICA",
+  "version": "1.0.0",
+  "description": "Tra cứu hàng loạt hoá đơn điện tử MobiFone Invoice, chụp kết quả và xuất Word để in.",
+  "action": { "default_title": "Mở HICA" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["scripting", "storage", "contentSettings"],
+  "host_permissions": ["<all_urls>"],
+  "content_security_policy": { "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'" }
+}

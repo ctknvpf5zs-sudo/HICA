@@ -1,0 +1,21 @@
+HICA - TRA CỨU HOÁ ĐƠN MOBIFONE INVOICE
+
+CÀI ĐẶT (một lần, trên máy tính, dùng Edge / Chrome / Cốc Cốc)
+1. Giải nén, để thư mục HICA ở chỗ cố định (ví dụ D:\HICA). Đừng xoá thư mục này sau khi cài.
+2. Mở edge://extensions (Edge) hoặc chrome://extensions (Chrome).
+3. Bật "Chế độ nhà phát triển" (Developer mode).
+4. Bấm "Tải tiện ích đã giải nén" (Load unpacked), chọn thư mục HICA có file manifest.json.
+5. Bấm biểu tượng mảnh ghép cạnh thanh địa chỉ, ghim HICA.
+
+SỬ DỤNG
+1. Bấm biểu tượng HICA, thả các file XML, PDF, ảnh vào.
+2. Xem lại bảng. Ô viền đỏ: còn thiếu. Ô viền vàng: cần đối chiếu.
+3. Bấm "Tra cứu". Không đóng hoặc thu nhỏ cửa sổ tra cứu.
+   - Nếu trang hỏi mã xác nhận: bạn nhập mã, nhấn Enter, HICA làm tiếp.
+   - Nếu HICA chưa tự tra được: làm tay một lần theo thanh hướng dẫn, HICA sẽ nhớ cho các lần sau.
+4. Bấm "Tải file Word" rồi in.
+
+DỮ LIỆU
+File hoá đơn được đọc ngay trên máy. HICA chỉ gửi mã số thuế và số bảo mật tới trang tra cứu của MobiFone.
+
+Thư viện nguồn mở: pdf.js (Apache-2.0), Tesseract.js (Apache-2.0), docx (MIT).

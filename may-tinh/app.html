@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>HICA - Tra cứu hoá đơn</title>
+<link rel="icon" href="icons/48.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <img src="icons/128.png" alt="" width="44" height="44">
+  <div><h1>HICA</h1><p>Tra cứu hoá đơn MobiFone Invoice hàng loạt</p></div>
+</header>
+<main>
+  <label id="drop" for="file">
+    <strong>Chọn hoặc kéo thả hoá đơn vào đây</strong>
+    <span>XML, PDF, ảnh JPG/PNG. Chọn được nhiều file một lần.</span>
+    <input id="file" type="file" multiple accept=".xml,.pdf,.jpg,.jpeg,.png,.webp,.bmp">
+  </label>
+  <p id="msg" role="status"></p>
+
+  <section id="work" hidden>
+    <div class="bar">
+      <button id="run" class="primary">Tra cứu</button>
+      <button id="stop" hidden>Dừng</button>
+      <button id="word" disabled>Tải file Word</button>
+      <span id="count"></span>
+      <button id="clear" class="quiet">Xoá danh sách</button>
+    </div>
+    <div class="scroll">
+      <table>
+        <thead><tr><th>#</th><th>File</th><th>MST bên bán</th><th>Số bảo mật</th><th>Hoá đơn</th><th>Kết quả</th><th></th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <details>
+    <summary>Tuỳ chọn</summary>
+    <div class="opts">
+      <label>Trang tra cứu <input id="o-url" type="url"></label>
+      <label>Khổ giấy <select id="o-orient"><option value="auto">A4, tự chọn dọc/ngang</option><option value="portrait">A4 dọc</option><option value="landscape">A4 ngang</option></select></label>
+      <label>Chờ thêm trước khi chụp (giây) <input id="o-wait" type="number" min="0" max="20" step="0.5"></label>
+      <label class="chk"><input id="o-cap" type="checkbox"> Ghi tên file và giờ tra cứu dưới mỗi ảnh</label>
+      <label class="chk"><input id="o-nf" type="checkbox"> Đưa cả hoá đơn "không tìm thấy" vào Word</label>
+    </div>
+    <div class="bar">
+      <button id="diag">Lưu file chẩn đoán</button>
+      <button id="forget">Quên cách điền đã học</button>
+    </div>
+    <p class="note">File chẩn đoán ghi cấu trúc trang tra cứu (tên ô, tên nút), không ghi mã số thuế, số bảo mật hay nội dung hoá đơn.</p>
+  </details>
+</main>
+<dialog id="view"><img alt="Ảnh chụp kết quả"><button>Đóng</button></dialog>
+<script src="lib/docx.js"></script>
+<script src="lib/tesseract.min.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
